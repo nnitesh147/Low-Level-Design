@@ -1,0 +1,2 @@
+When to use strategy pattern:
+    1. When you see two child classes are having same code for a function which is not present in Parent class.
